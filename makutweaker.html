@@ -124,14 +124,84 @@
     <div class="panel open">
         <div class="panel-content">
             <h1 data-i18n="sys_req_title">Системные требования</h1>
-            <p data-i18n="sys_req_p1">• Для запуска программы требуется Windows 10 1809 (2018) и библиотека NET Core 8.0.</p>
+            <p data-i18n="sys_req_p1">• Для запуска программы требуется Windows 10 1809 (2018) и библиотека NET Core 10.0.</p>
             <p data-i18n="sys_req_p2">• Для полного функционала нужна Windows 11 22H2.</p>
         </div>
     </div>
 </div>
 
 <div class="accordion-container ru-update-only">
-    <button class="accordion">Новое актуальное обновление - MakuTweaker 5.8 (25 августа 2026)</button>
+    <button class="accordion">Новое актуальное обновление - MakuTweaker 5.9 (14 марта 2027)</button>
+    <div class="panel">
+        <div class="panel-content">
+            <h1>Новое глобальное обновление - MakuTweaker 5.9!</h1>
+            <p>Новое крупное обновление, которое добавляет сразу две новые вкладки, серьёзно прокачивает Диспетчер задач и "Информацию о ПК", переводит программу на новую платформу .NET 10 и приносит десятки полезных улучшений и исправлений!</p>
+
+            <h2>Новая вкладка "Управление приложениями"</h2>
+            <ul>
+                <li>В MakuTweaker появилась полноценная, быстрая и современная замена стандартному окну "Программы и компоненты"! В списке отображаются все установленные классические приложения с их иконками, издателем, датой установки и версией.</li>
+                <li>Системный мусор и служебные компоненты Microsoft скрыты по умолчанию, чтобы не засорять список стандартными приложениями, но при желании их всегда можно вернуть галочкой в настройках вкладки.</li>
+                <li>Работает живой поиск по названию и издателю через нижнюю строку поиска, 4 режима сортировки - по алфавиту и по дате установки, а также экспорт всего списка приложений в текстовый файл.</li>
+                <li>Если программа уже была удалена вручную и её деинсталлятор не найден или завершается с ошибкой, твикер сам предложит полностью убрать эту запись - не только из своего списка, но и из реестра Windows, чтобы она исчезла и из стандартной Панели управления!</li>
+                <li>Через контекстное меню и настройки можно открыть расположение программы, скрыть сразу все приложения не нужного издателя, удалять программы клавишей Delete или включить запуск деинсталлятора по двойному клику.</li>
+            </ul>
+
+            <h2>Новая вкладка "Управление автозагрузкой"</h2>
+            <ul>
+                <li>Собирает в одном удобном списке абсолютно все источники автозагрузки - программы для текущего пользователя, общую автозагрузку для всех пользователей, обе системные папки автозагрузки, а также современные приложения из Microsoft Store.</li>
+                <li>Каждую запись можно быстро включить или отключить переключателем, отсортировать список по названию или статусу, найти нужную программу через нижнюю строку поиска, открыть расположение файла двойным кликом или полностью удалить запись из автозагрузки.</li>
+                <li>А благодаря кнопке "Добавить приложение" - вы сможете за пару секунд добавить в автозагрузку любой .exe, ярлык или скрипт сами.</li>
+            </ul>
+
+            <h2>Диспетчер задач и Мониторинг ресурсов</h2>
+            <ul>
+                <li>В "Управлении процессами" появились 7 настраиваемых колонок (Память, ЦП, Диск, Сеть, PID, Видеокарта и Видеопамять) - их можно включать, отключать и менять местами перетаскиванием в настройках! Поддерживается сортировка по любой колонке, перетаскиваемый разделитель ширины меню метрик и горизонтальная прокрутка.</li>
+                <li>Добавлена функция заморозки и разморозки процессов через контекстное меню, подсветка строк по уровню нагрузки, отображение общей загрузки ОЗУ вверху, выбор видеокарты для нового мониторинга потребления по процессам и ускорение графиков вплоть до 250 мс.</li>
+                <li>Сбор процессов был улучшен и оптимизирован, мониторинг автоматически ставится на паузу при сворачивании окна, а кнопка завершения процесса теперь закрывает только конкретный процесс, а не всю его группу.</li>
+                <li>В "Мониторинге ресурсов" на вкладке "Диск" появились S.M.A.R.T.-показатели! Состояние здоровья, число включений и время наработки. Название процессора теперь выводится мгновенно, а в списке дисков скрываются пустые неразмеченные диски без буквы.</li>
+                <li>Благодаря моему другу, было значительно улучшено определение типов накопителей (RAID-массивы, SCSI, IDE, SATA, Storage Spaces, виртуальные диски и карты памяти SD/SDXC в кардридерах), а на виртуальных машинах недоступные разделы теперь скрываются автоматически.</li>
+            </ul>
+
+            <h2>Информация о ПК и Бенчмарки</h2>
+            <ul>
+                <li>Появился полноценный бенчмарк видеокарты, который проводит трёхкратный тест вычислений и пропускной способности памяти с выводом среднего результата. Теперь и в "Оценке ПК" видеокарта оценивается по реальному тесту, а все тесты проходят параллельно!</li>
+                <li>Добавлен экспорт характеристик в виде красивой PNG картинки на фоне размытых обоев рабочего стола - можно сохранить общий отчёт в соотношении сторон 16:9 или 1:1, отдельную категорию, сразу все 5 категорий или поставить галочку "Только копировать картинку в буфер обмена" без сохранения файла.</li>
+                <li>В разделе накопителей теперь отображаются данные S.M.A.R.T. (здоровье, число включений и время наработки), переписан тест скорости диска, а на виртуальных машинах автоматически включается аккуратный режим со скрытием недоступных данных.</li>
+                <li>В "Информации о ПК" и "Информации о Windows" заработало копирование любой карточки по клику, а так же множественный выбор через Ctrl+клик и Ctrl+C. Сама вкладка "Информация о Windows" теперь загружается без задержек и точнее определяет активацию Windows, Защитник, Изоляцию ядра, SmartScreen и UAC.</li>
+            </ul>
+
+            <h2>Вкладка "Система и восстановление"</h2>
+            <ul>
+                <li>Появилась функция переноса пользовательских данных в один клик - переносит Рабочий стол, Документы, Изображения, Видео и Загрузки на другой диск или в выбранную папку, с двумя полосами общего прогресса, и по категории.</li>
+                <li>Добавлена очистка кэша шейдеров видеокарты (кэша NVIDIA, AMD, Intel, и Direct3D) и новый твик "Убрать лимит на длину пути в 255 символов".</li>
+                <li>Порог отображения всех очисток снижен со 100 МБ до 50 МБ, был исправлен подсчёт Корзины, а очистка кэша миниатюр теперь корректно закрывает и перезапускает Проводник.</li>
+            </ul>
+
+            <h2>Вкладка "Удаление UWP-приложений" и "Быстрая настройка Windows"</h2>
+            <ul>
+                <li>В обеих вкладках был обновлён интерфейс - карточки переведены на удобные галочки с кликом по всей строке, а вкладка удаления UWP теперь видна всегда.</li>
+                <li>Полностью переписан движок удаления UWP. Был ускорен поиск приложений, исправлена загрузка иконок, а так же появилась защита от зависаний. По многочисленным просьбам - было расширено удаление компонентов Xbox, папка OneDrive больше не удаляется если в ней есть файлы, а кодовое слово подтверждения было упрощено с ILOVEMAKUTWEAKER до DELETE.</li>
+            </ul>
+
+            <h2>Windows Update и Продвинутые настройки</h2>
+            <ul>
+                <li>В "Windows Update" добавлены 2 новые функции: "Отключить отправку необязательных диагностических данных" и "Запретить загрузку OEM-компонентов в Центре обновлений". Исправлена блокировка версии Windows и была реализована более безопасная работа с файлом hosts.</li>
+                <li>В "Продвинутых настройках" появился новый твик "Планирование графического процессора с аппаратным ускорением (HAGS)". Улучшена блокировщика процессов и блокировщика сайтов (добавлена блокировка IPv6 и автоматический сброс DNS-кэша).</li>
+            </ul>
+
+            <h2>Команды запуска, настройки и общие улучшения</h2>
+            <ul>
+                <li>Появились новые команды для Win+R и терминала: <b>mt fetch</b> - вывод характеристик ПК и дисков в консоли в стиле fastfetch,<br><b>mt s <минуты></b> - мгновенный запуск таймера выключения, и <b>mt app</b> - быстрый переход в "Управление приложениями".</li>
+                <li>Вкладка "Активация Windows" была удалена. Для дальнейшей активации Windows вы можете ознакомиться с сайтом <a href="https://massgrave.dev/" target="_blank" rel="noopener noreferrer">massgrave.dev</a>.</li>
+                <li>Была удалена функция "Отображать скрытые вкладки", и обновлена музыкальная пасхалка в "О программе".
+                <li>Окно программы было увеличено до 1200×756, а так же был добавлен перенос настроек при обновлении программы.</li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<div class="accordion-container ru-update-only">
+    <button class="accordion">Обновление MakuTweaker 5.8 (25 августа 2026)</button>
     <div class="panel">
         <div class="panel-content">
             <h1>Новое глобальное обновление - MakuTweaker 5.8!</h1>
@@ -413,7 +483,18 @@
     </div>
 </div>
 
-<h1 data-i18n="download_title" style="font-size: 1.8rem; margin-top: 50px; margin-bottom: 5px;">Скачать MakuTweaker</h1>
+<div class="ru-en-only">
+    <h1 data-i18n="download_59_title" style="font-size: 1.8rem; margin-top: 50px; margin-bottom: 5px;">Скачать новый MakuTweaker 5.9 на Boosty</h1>
+    <p data-i18n="download_59_desc" style="margin-top: 4px; margin-bottom: 14px; opacity: 0.85;">Эксклюзив для тех, кто поддерживает разработку финансово, до 14 марта 2027 года.</p>
+    <div class="buttons" style="margin-top: 0; padding-top: 0; margin-bottom: 20px;">
+        <a href="https://boosty.to/adderly/posts/8f18a717-4a95-4bc5-8e46-b940a44883ba" class="btn-primary" style="display: flex; align-items: center;" target="_blank" rel="noopener noreferrer" onclick="gtag('event', 'download', { DownloadBtn: 'MakuTweaker_59_Boosty' });">
+            <img src="icons/boosty.png" alt="Boosty" style="width: 24px; margin-right: 10px;"> 
+            <span data-i18n="boosty_59_btn">Скачать на Boosty</span>
+        </a>
+    </div>
+</div>
+
+<h1 data-i18n="download_title" style="font-size: 1.8rem; margin-top: 30px; margin-bottom: 5px;">Скачать MakuTweaker 5.8</h1>
 <div class="buttons" style="margin-top: 0; padding-top: 0; margin-bottom: 20px;">
     <a href="https://www.mediafire.com/file/e1lsfzzc1bnn94g/MakuTweaker+5.8.7+Setup.exe/file" class="btn-primary" style="display: flex; align-items: center;" target="_blank" rel="noopener noreferrer" onclick="gtag('event', 'download', { DownloadBtn: 'MakuTweaker' });">
         <img src="icons/mediafire.png" alt="MediaFire" style="width: 24px; margin-right: 10px; border-radius: 4px;"> 
@@ -425,7 +506,7 @@
     </a>
 </div>
 
-<h1 data-i18n="portable_btn" style="font-size: 1.8rem; margin-top: 30px; margin-bottom: 5px;">Портативная версия</h1>
+<h1 data-i18n="portable_btn" style="font-size: 1.8rem; margin-top: 30px; margin-bottom: 5px;">Портативная версия 5.8</h1>
 <div class="buttons" style="margin-top: 0; padding-top: 0; margin-bottom: 20px;">
     <a href="https://www.mediafire.com/file/5bzxarj93xpuetq/MakuTweaker+5.8.7.exe/file" class="btn-primary" style="display: flex; align-items: center;" target="_blank" rel="noopener noreferrer" onclick="gtag('event', 'download', { DownloadBtn: 'MakuTweaker_Portable' });">
         <img src="icons/mediafire.png" alt="MediaFire" style="width: 24px; margin-right: 10px; border-radius: 4px;"> 
@@ -539,14 +620,17 @@ const translations = {
         title: "Скачать MakuTweaker",
         desc: `Самый дружелюбный и полезный твикер для Windows.<br>
         В этой программе вы можете гибко настроить и персонализировать систему, а так же управлять процессами и посмотреть подробную информацию о характеристиках вашего ПК! Также, вы можете выполнить быструю настройку Windows, управлять системными компонентами и избавиться от системного мусора! В MakuTweaker доступно несколько тем оформления, благодаря которым вы можете настроить программу на свой вкус.`,
-        download_title: "Скачать MakuTweaker",
+        download_59_title: "Скачать новый MakuTweaker 5.9 на Boosty",
+        download_59_desc: "Эксклюзив для тех, кто поддерживает разработку финансово, до 14 марта 2027 года.",
+        boosty_59_btn: "Скачать на Boosty",
+        download_title: "Скачать MakuTweaker 5.8",
         download_btn: "Скачать MakuTweaker",
         alt_variant_btn: "Альтернативная ссылка",
-        portable_btn: "Портативная версия",
+        portable_btn: "Портативная версия 5.8",
         other_resources_title: "Прочие ресурсы MakuTweaker",
         bench_btn: "Посмотреть результаты MakuBench",
         sys_req_title: "Системные требования",
-        sys_req_p1: "• Для запуска программы требуется Windows 10 1809 (2018) и библиотека NET Core 8.0.",
+        sys_req_p1: "• Для запуска программы требуется Windows 10 1809 (2018) и библиотека NET Core 10.0.",
         sys_req_p2: "• Для полного функционала нужна Windows 11 22H2.",
         legacy_btn: "MakuTweaker для Windows 8.1 / Windows 7"
     },
@@ -558,14 +642,17 @@ const translations = {
         За допомогою цієї програми ви можете гнучко налаштувати та персоналізувати систему, керувати процесами і переглядати детальну інформацію про характеристики вашого ПК!<br>
         Також ви можете виконати швидке налаштування Windows,<br>керувати встановленням компонентів системи та видаляти системне сміття.<br>
         MakuTweaker пропонує кілька тем інтерфейсу, які дозволяють налаштувати програму на ваш смак.`,
-        download_title: "Завантажити MakuTweaker",
+        download_59_title: "Завантажити новий MakuTweaker 5.9 на Boosty",
+        download_59_desc: "Ексклюзив для тих, хто підтримує розробку фінансово, до 14 березня 2027 року.",
+        boosty_59_btn: "Завантажити на Boosty",
+        download_title: "Завантажити MakuTweaker 5.8",
         download_btn: "Завантажити MakuTweaker",
         alt_variant_btn: "Альтернативне посилання",
-        portable_btn: "Портативна версія",
+        portable_btn: "Портативна версія 5.8",
         other_resources_title: "Інші ресурси MakuTweaker",
         bench_btn: "Переглянути результати MakuBench",
         sys_req_title: "Системні вимоги",
-        sys_req_p1: "• Для запуску програми потрібна Windows 10 1809 (2018) та бібліотека NET Core 8.0.",
+        sys_req_p1: "• Для запуску програми потрібна Windows 10 1809 (2018) та бібліотека NET Core 10.0.",
         sys_req_p2: "• Для повного функціоналу потрібна Windows 11 22H2.",
         legacy_btn: "MakuTweaker для Windows 8.1 / Windows 7"
     },
@@ -577,14 +664,17 @@ const translations = {
         With this program, you can flexibly configure and personalize the system, manage processes,<br>and view detailed information about your PC’s specifications!<br>
         You can also perform a quick Windows setup, manage system components, and remove system bloatware.<br>
         MakuTweaker offers several interface themes that allow you to customize the program to your taste.`,
-        download_title: "Download MakuTweaker",
+        download_59_title: "Download the new MakuTweaker 5.9 on Boosty",
+        download_59_desc: "Exclusive for financial supporters until March 14, 2027.",
+        boosty_59_btn: "Download on Boosty",
+        download_title: "Download MakuTweaker 5.8",
         download_btn: "Download MakuTweaker",
         alt_variant_btn: "Alternative Link",
-        portable_btn: "Portable Version",
+        portable_btn: "Portable Version 5.8",
         other_resources_title: "Other MakuTweaker Resources",
         bench_btn: "View MakuBench Results",
         sys_req_title: "System Requirements",
-        sys_req_p1: "• To run the program, Windows 10 1809 (2018) and the NET Core 8.0 library are required.",
+        sys_req_p1: "• To run the program, Windows 10 1809 (2018) and the NET Core 10.0 library are required.",
         sys_req_p2: "• For full functionality, Windows 11 22H2 is required.",
         legacy_btn: "MakuTweaker for Windows 8.1 / Windows 7"
     },
@@ -596,14 +686,17 @@ const translations = {
         通过该程序，您可以灵活地配置和个性化系统、管理进程，并查看有关您电脑硬件规格的详细信息！<br>
         此外，您还可以快速配置 Windows、管理系统组件的安装，并清理系统垃圾。<br>
         MakuTweaker 提供多种界面主题，让您可以根据自己的喜好自定义程序外观。`,
-        download_title: "下载 MakuTweaker",
+        download_59_title: "在 Boosty 上下载全新 MakuTweaker 5.9",
+        download_59_desc: "面向资助支持者的专属抢先体验，独占至 2027 年 3 月 14 日。",
+        boosty_59_btn: "在 Boosty 上下载",
+        download_title: "下载 MakuTweaker 5.8",
         download_btn: "下载 MakuTweaker",
         alt_variant_btn: "备用链接",
-        portable_btn: "便携版",
+        portable_btn: "便携版 5.8",
         other_resources_title: "其他 MakuTweaker 资源",
         bench_btn: "查看 MakuBench 结果",
         sys_req_title: "系统要求",
-        sys_req_p1: "• 运行该程序需要 Windows 10 1809 (2018) 和 NET Core 8.0 库。",
+        sys_req_p1: "• 运行该程序需要 Windows 10 1809 (2018) 和 NET Core 10.0 库。",
         sys_req_p2: "• 要获得完整功能，需要 Windows 11 22H2。",
         legacy_btn: "MakuTweaker 适用于 Windows 8.1 / Windows 7"
     },
@@ -615,14 +708,17 @@ const translations = {
         このプログラムでは、システムを柔軟に設定・カスタマイズしたり、プロセスを管理したり、PC の仕様に関する詳細な情報を確認することができます！<br>
         また、Windows のクイック設定の実行、システムコンポーネントのインストール管理<br>不要なシステムファイルの削除も可能です。<br>
         MakuTweaker には複数のテーマが用意されており、好みに合わせてプログラムの外観をカスタマイズできます。`,
-        download_title: "MakuTweaker ダウンロード",
+        download_59_title: "新しい MakuTweaker 5.9 を Boosty でダウンロード",
+        download_59_desc: "2027年3月14日まで、開発を金銭的に支援してくださる方向けの限定先行公開です。",
+        boosty_59_btn: "Boosty でダウンロード",
+        download_title: "MakuTweaker 5.8 ダウンロード",
         download_btn: "ダウンロード",
         alt_variant_btn: "代替リンク",
-        portable_btn: "ポータブル版",
+        portable_btn: "ポータブル版 5.8",
         other_resources_title: "MakuTweaker のその他のリソース",
         bench_btn: "MakuBench の結果を見る",
         sys_req_title: "システム要件",
-        sys_req_p1: "• プログラムを実行するには、Windows 10 1809 (2018) と NET Core 8.0 ライブラリが必要です。",
+        sys_req_p1: "• プログラムを実行するには、Windows 10 1809 (2018) と NET Core 10.0 ライブラリが必要です。",
         sys_req_p2: "• すべての機能を利用するには、Windows 11 22H2 が必要です。",
         legacy_btn: "Windows 8.1 / Windows 7 向け MakuTweaker"
     }
@@ -648,6 +744,10 @@ function applyLang(lang) {
 
     document.querySelectorAll('.ru-update-only').forEach(el => {
         el.style.display = (lang === 'ru') ? 'block' : 'none';
+    });
+
+    document.querySelectorAll('.ru-en-only').forEach(el => {
+        el.style.display = (lang === 'ru' || lang === 'en') ? 'block' : 'none';
     });
 }
 
